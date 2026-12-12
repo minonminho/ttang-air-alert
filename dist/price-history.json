@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T08:26:16.406Z",
+  "updatedAt": "2026-12-12T08:41:02.207Z",
   "retentionDays": 120,
   "source": "Google Flights verified nonstop round-trip daily route-duration minimum",
   "interpretation": "Each price is a daily observed minimum across different flight departure dates for the same origin, destination airport and trip length; not a price change for an identical ticket.",
@@ -32744,6 +32744,806 @@
       "minPrice": 309000,
       "checkedAt": "2026-12-11T08:26:16.245Z",
       "sampleCount": 27
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "GMP",
+      "cityCode": "NRT",
+      "arrivalAirportCode": "HND",
+      "tripDays": 3,
+      "minPrice": 527300,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 112
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "GMP",
+      "cityCode": "NRT",
+      "arrivalAirportCode": "HND",
+      "tripDays": 4,
+      "minPrice": 527300,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 129
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "GMP",
+      "cityCode": "NRT",
+      "arrivalAirportCode": "HND",
+      "tripDays": 5,
+      "minPrice": 527300,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 147
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "GMP",
+      "cityCode": "NRT",
+      "arrivalAirportCode": "HND",
+      "tripDays": 6,
+      "minPrice": 527300,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 162
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "AOJ",
+      "arrivalAirportCode": "AOJ",
+      "tripDays": 3,
+      "minPrice": 502700,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 9
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "AOJ",
+      "arrivalAirportCode": "AOJ",
+      "tripDays": 4,
+      "minPrice": 527700,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 17
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "AOJ",
+      "arrivalAirportCode": "AOJ",
+      "tripDays": 5,
+      "minPrice": 502700,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 3
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "AOJ",
+      "arrivalAirportCode": "AOJ",
+      "tripDays": 6,
+      "minPrice": 387700,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 23
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "CTS",
+      "arrivalAirportCode": "CTS",
+      "tripDays": 3,
+      "minPrice": 481200,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 114
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "CTS",
+      "arrivalAirportCode": "CTS",
+      "tripDays": 4,
+      "minPrice": 446200,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 129
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "CTS",
+      "arrivalAirportCode": "CTS",
+      "tripDays": 5,
+      "minPrice": 418811,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 135
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "CTS",
+      "arrivalAirportCode": "CTS",
+      "tripDays": 6,
+      "minPrice": 411200,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 157
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "FSZ",
+      "arrivalAirportCode": "FSZ",
+      "tripDays": 3,
+      "minPrice": 384182,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 67
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "FSZ",
+      "arrivalAirportCode": "FSZ",
+      "tripDays": 4,
+      "minPrice": 366600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 81
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "FSZ",
+      "arrivalAirportCode": "FSZ",
+      "tripDays": 5,
+      "minPrice": 366600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 87
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "FSZ",
+      "arrivalAirportCode": "FSZ",
+      "tripDays": 6,
+      "minPrice": 356600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 93
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "FUK",
+      "arrivalAirportCode": "FUK",
+      "tripDays": 3,
+      "minPrice": 439668,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 7
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "FUK",
+      "arrivalAirportCode": "FUK",
+      "tripDays": 4,
+      "minPrice": 410040,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 10
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "FUK",
+      "arrivalAirportCode": "FUK",
+      "tripDays": 5,
+      "minPrice": 407900,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 9
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "FUK",
+      "arrivalAirportCode": "FUK",
+      "tripDays": 6,
+      "minPrice": 431438,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 10
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "HIJ",
+      "arrivalAirportCode": "HIJ",
+      "tripDays": 3,
+      "minPrice": 331400,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 82
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "HIJ",
+      "arrivalAirportCode": "HIJ",
+      "tripDays": 4,
+      "minPrice": 311400,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 94
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "HIJ",
+      "arrivalAirportCode": "HIJ",
+      "tripDays": 5,
+      "minPrice": 291400,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 110
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "HIJ",
+      "arrivalAirportCode": "HIJ",
+      "tripDays": 6,
+      "minPrice": 291400,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 114
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "HSG",
+      "arrivalAirportCode": "HSG",
+      "tripDays": 3,
+      "minPrice": 328900,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 18
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "HSG",
+      "arrivalAirportCode": "HSG",
+      "tripDays": 4,
+      "minPrice": 308900,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 15
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "HSG",
+      "arrivalAirportCode": "HSG",
+      "tripDays": 5,
+      "minPrice": 308900,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 22
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "HSG",
+      "arrivalAirportCode": "HSG",
+      "tripDays": 6,
+      "minPrice": 278900,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 19
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KIJ",
+      "arrivalAirportCode": "KIJ",
+      "tripDays": 3,
+      "minPrice": 384600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 21
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KIJ",
+      "arrivalAirportCode": "KIJ",
+      "tripDays": 4,
+      "minPrice": 339600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 24
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KIJ",
+      "arrivalAirportCode": "KIJ",
+      "tripDays": 5,
+      "minPrice": 339600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 26
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KIJ",
+      "arrivalAirportCode": "KIJ",
+      "tripDays": 6,
+      "minPrice": 339600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 28
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KIX",
+      "arrivalAirportCode": "KIX",
+      "tripDays": 3,
+      "minPrice": 278600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 120
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KIX",
+      "arrivalAirportCode": "KIX",
+      "tripDays": 4,
+      "minPrice": 268600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 134
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KIX",
+      "arrivalAirportCode": "KIX",
+      "tripDays": 5,
+      "minPrice": 258600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 147
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KIX",
+      "arrivalAirportCode": "KIX",
+      "tripDays": 6,
+      "minPrice": 248600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 161
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KMI",
+      "arrivalAirportCode": "KMI",
+      "tripDays": 3,
+      "minPrice": 360300,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 19
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KMI",
+      "arrivalAirportCode": "KMI",
+      "tripDays": 4,
+      "minPrice": 360300,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 23
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KMI",
+      "arrivalAirportCode": "KMI",
+      "tripDays": 5,
+      "minPrice": 330300,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 27
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KMI",
+      "arrivalAirportCode": "KMI",
+      "tripDays": 6,
+      "minPrice": 330300,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 28
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KMJ",
+      "arrivalAirportCode": "KMJ",
+      "tripDays": 3,
+      "minPrice": 364500,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 49
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KMJ",
+      "arrivalAirportCode": "KMJ",
+      "tripDays": 4,
+      "minPrice": 354500,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 54
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KMJ",
+      "arrivalAirportCode": "KMJ",
+      "tripDays": 5,
+      "minPrice": 333900,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 58
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KMJ",
+      "arrivalAirportCode": "KMJ",
+      "tripDays": 6,
+      "minPrice": 333900,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 63
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KMQ",
+      "arrivalAirportCode": "KMQ",
+      "tripDays": 3,
+      "minPrice": 394600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 20
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KMQ",
+      "arrivalAirportCode": "KMQ",
+      "tripDays": 4,
+      "minPrice": 359600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 24
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KMQ",
+      "arrivalAirportCode": "KMQ",
+      "tripDays": 5,
+      "minPrice": 359600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 26
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KMQ",
+      "arrivalAirportCode": "KMQ",
+      "tripDays": 6,
+      "minPrice": 359600,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 31
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KOJ",
+      "arrivalAirportCode": "KOJ",
+      "tripDays": 3,
+      "minPrice": 432400,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 31
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KOJ",
+      "arrivalAirportCode": "KOJ",
+      "tripDays": 4,
+      "minPrice": 417400,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 36
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KOJ",
+      "arrivalAirportCode": "KOJ",
+      "tripDays": 5,
+      "minPrice": 417400,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 33
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "KOJ",
+      "arrivalAirportCode": "KOJ",
+      "tripDays": 6,
+      "minPrice": 417400,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 33
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "MYJ",
+      "arrivalAirportCode": "MYJ",
+      "tripDays": 3,
+      "minPrice": 304000,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 61
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "MYJ",
+      "arrivalAirportCode": "MYJ",
+      "tripDays": 4,
+      "minPrice": 304000,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 67
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "MYJ",
+      "arrivalAirportCode": "MYJ",
+      "tripDays": 5,
+      "minPrice": 290000,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 82
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "MYJ",
+      "arrivalAirportCode": "MYJ",
+      "tripDays": 6,
+      "minPrice": 290000,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 96
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "NGS",
+      "arrivalAirportCode": "NGS",
+      "tripDays": 3,
+      "minPrice": 332200,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 9
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "NGS",
+      "arrivalAirportCode": "NGS",
+      "tripDays": 4,
+      "minPrice": 352200,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 9
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "NGS",
+      "arrivalAirportCode": "NGS",
+      "tripDays": 5,
+      "minPrice": 357200,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 2
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "NGS",
+      "arrivalAirportCode": "NGS",
+      "tripDays": 6,
+      "minPrice": 352200,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 11
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "NRT",
+      "arrivalAirportCode": "NRT",
+      "tripDays": 3,
+      "minPrice": 348495,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 111
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "NRT",
+      "arrivalAirportCode": "NRT",
+      "tripDays": 4,
+      "minPrice": 332795,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 130
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "NRT",
+      "arrivalAirportCode": "NRT",
+      "tripDays": 5,
+      "minPrice": 342635,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 136
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "NRT",
+      "arrivalAirportCode": "NRT",
+      "tripDays": 6,
+      "minPrice": 332795,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 160
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "OIT",
+      "arrivalAirportCode": "OIT",
+      "tripDays": 3,
+      "minPrice": 360000,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 47
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "OIT",
+      "arrivalAirportCode": "OIT",
+      "tripDays": 4,
+      "minPrice": 350000,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 40
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "OIT",
+      "arrivalAirportCode": "OIT",
+      "tripDays": 5,
+      "minPrice": 310000,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 55
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "OIT",
+      "arrivalAirportCode": "OIT",
+      "tripDays": 6,
+      "minPrice": 290000,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 47
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "SDJ",
+      "arrivalAirportCode": "SDJ",
+      "tripDays": 3,
+      "minPrice": 358800,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 44
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "SDJ",
+      "arrivalAirportCode": "SDJ",
+      "tripDays": 4,
+      "minPrice": 395500,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 36
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "SDJ",
+      "arrivalAirportCode": "SDJ",
+      "tripDays": 5,
+      "minPrice": 290800,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 61
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "SDJ",
+      "arrivalAirportCode": "SDJ",
+      "tripDays": 6,
+      "minPrice": 367392,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 49
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "TAK",
+      "arrivalAirportCode": "TAK",
+      "tripDays": 3,
+      "minPrice": 313700,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 41
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "TAK",
+      "arrivalAirportCode": "TAK",
+      "tripDays": 4,
+      "minPrice": 310300,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 50
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "TAK",
+      "arrivalAirportCode": "TAK",
+      "tripDays": 5,
+      "minPrice": 289700,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 57
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "TAK",
+      "arrivalAirportCode": "TAK",
+      "tripDays": 6,
+      "minPrice": 294700,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 62
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "YGJ",
+      "arrivalAirportCode": "YGJ",
+      "tripDays": 3,
+      "minPrice": 339000,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 19
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "YGJ",
+      "arrivalAirportCode": "YGJ",
+      "tripDays": 4,
+      "minPrice": 329000,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 22
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "YGJ",
+      "arrivalAirportCode": "YGJ",
+      "tripDays": 5,
+      "minPrice": 314000,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 26
+    },
+    {
+      "day": "2026-12-12",
+      "departureCode": "ICN",
+      "cityCode": "YGJ",
+      "arrivalAirportCode": "YGJ",
+      "tripDays": 6,
+      "minPrice": 309000,
+      "checkedAt": "2026-12-12T08:41:01.983Z",
+      "sampleCount": 28
     }
   ]
 }
