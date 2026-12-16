@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T13:14:20.294Z",
+  "fetchedAt": "2026-12-16T08:08:47.050Z",
   "sources": [
     {
       "id": "ttang",
@@ -27,15 +27,15 @@
     {
       "id": "ttang",
       "status": "ok",
-      "fetchedCount": 2,
-      "publishedCount": 2,
+      "fetchedCount": 4,
+      "publishedCount": 4,
       "reason": ""
     },
     {
       "id": "modetour",
-      "status": "empty",
-      "fetchedCount": 0,
-      "publishedCount": 0,
+      "status": "ok",
+      "fetchedCount": 3,
+      "publishedCount": 3,
       "reason": ""
     },
     {
@@ -47,10 +47,10 @@
     },
     {
       "id": "ybtour",
-      "status": "unverified",
-      "fetchedCount": 1,
+      "status": "empty",
+      "fetchedCount": 0,
       "publishedCount": 0,
-      "reason": "판매처 목록에서 왕복 직항 여부를 확인할 수 없어 제외했습니다."
+      "reason": ""
     }
   ],
   "criteria": {
@@ -63,6 +63,26 @@
     "ttangHorizonMonths": 3
   },
   "deals": [
+    {
+      "sourceId": "modetour",
+      "sourceName": "모두투어",
+      "departure": "인천",
+      "departureCode": "ICN",
+      "arrival": "후쿠오카",
+      "arrivalCode": "FUK",
+      "airline": "이스타항공",
+      "airlineCode": "ZE",
+      "nonstop": true,
+      "fromDate": "2026-12-18",
+      "toDate": "2026-12-20",
+      "tripType": "왕복",
+      "price": 269000,
+      "minimumPassengers": 1,
+      "masterId": "20122746",
+      "gubun": "MODETOUR",
+      "reservationUrl": "https://www.modetour.com/flights/discount-flight/reservation-page?id=20122746&adult=1&child=0&infant=0&step=1",
+      "sourceUrl": "https://www.modetour.com/flights/discount-flight"
+    },
     {
       "sourceId": "ttang",
       "sourceName": "땡처리닷컴",
@@ -93,6 +113,52 @@
       "dateType": "itinerary",
       "departure": "인천",
       "departureCode": "ICN",
+      "arrival": "오키나와",
+      "arrivalCode": "OKA",
+      "airline": "트리니티 항공",
+      "airlineCode": "TW",
+      "nonstop": true,
+      "fromDate": "2026.12.22",
+      "toDate": "2026.12.25",
+      "durationDays": 4,
+      "tripType": "왕복",
+      "price": 299000,
+      "minimumPassengers": 1,
+      "masterId": "ICN-OKA-RT-0-4-TW",
+      "gubun": "VM",
+      "reservationUrl": "https://mm.ttang.com/ttangair/search/promotion/ttangIndex.do?depdate0=20261222&trip=RT",
+      "sourceUrl": "https://mm.ttang.com/ttangair/search/promotion/ttangIndex.do"
+    },
+    {
+      "sourceId": "ttang",
+      "sourceName": "땡처리닷컴",
+      "collection": "promotion-calendar",
+      "dateType": "itinerary",
+      "departure": "인천",
+      "departureCode": "ICN",
+      "arrival": "오키나와",
+      "arrivalCode": "OKA",
+      "airline": "트리니티 항공",
+      "airlineCode": "TW",
+      "nonstop": true,
+      "fromDate": "2026.12.23",
+      "toDate": "2026.12.26",
+      "durationDays": 4,
+      "tripType": "왕복",
+      "price": 299000,
+      "minimumPassengers": 1,
+      "masterId": "ICN-OKA-RT-0-4-TW",
+      "gubun": "VM",
+      "reservationUrl": "https://mm.ttang.com/ttangair/search/promotion/ttangIndex.do?depdate0=20261223&trip=RT",
+      "sourceUrl": "https://mm.ttang.com/ttangair/search/promotion/ttangIndex.do"
+    },
+    {
+      "sourceId": "ttang",
+      "sourceName": "땡처리닷컴",
+      "collection": "promotion-calendar",
+      "dateType": "itinerary",
+      "departure": "인천",
+      "departureCode": "ICN",
       "arrival": "고베",
       "arrivalCode": "UKB",
       "airline": "제주항공",
@@ -108,6 +174,46 @@
       "gubun": "VV",
       "reservationUrl": "https://mm.ttang.com/ttangair/search/promotion/ttangIndex.do?depdate0=20261230&trip=RT",
       "sourceUrl": "https://mm.ttang.com/ttangair/search/promotion/ttangIndex.do"
+    },
+    {
+      "sourceId": "modetour",
+      "sourceName": "모두투어",
+      "departure": "인천",
+      "departureCode": "ICN",
+      "arrival": "오키나와",
+      "arrivalCode": "OKA",
+      "airline": "트리니티 항공",
+      "airlineCode": "TW",
+      "nonstop": true,
+      "fromDate": "2026-12-22",
+      "toDate": "2026-12-25",
+      "tripType": "왕복",
+      "price": 299000,
+      "minimumPassengers": 1,
+      "masterId": "20130977",
+      "gubun": "MODETOUR",
+      "reservationUrl": "https://www.modetour.com/flights/discount-flight/reservation-page?id=20130977&adult=1&child=0&infant=0&step=1",
+      "sourceUrl": "https://www.modetour.com/flights/discount-flight"
+    },
+    {
+      "sourceId": "modetour",
+      "sourceName": "모두투어",
+      "departure": "인천",
+      "departureCode": "ICN",
+      "arrival": "오키나와",
+      "arrivalCode": "OKA",
+      "airline": "트리니티 항공",
+      "airlineCode": "TW",
+      "nonstop": true,
+      "fromDate": "2026-12-23",
+      "toDate": "2026-12-26",
+      "tripType": "왕복",
+      "price": 299000,
+      "minimumPassengers": 1,
+      "masterId": "20130991",
+      "gubun": "MODETOUR",
+      "reservationUrl": "https://www.modetour.com/flights/discount-flight/reservation-page?id=20130991&adult=1&child=0&infant=0&step=1",
+      "sourceUrl": "https://www.modetour.com/flights/discount-flight"
     }
   ]
 }
