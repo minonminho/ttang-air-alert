@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:06:16.843Z",
+  "updatedAt": "2026-12-16T23:01:26.948Z",
   "retentionDays": 120,
   "source": "Google Flights verified nonstop round-trip daily route-duration minimum",
   "interpretation": "Each price is a daily observed minimum across different flight departure dates for the same origin, destination airport and trip length; not a price change for an identical ticket.",
@@ -36524,6 +36524,46 @@
       "minPrice": 458900,
       "checkedAt": "2026-12-16T08:06:16.685Z",
       "sampleCount": 1
+    },
+    {
+      "day": "2026-12-17",
+      "departureCode": "ICN",
+      "cityCode": "AOJ",
+      "arrivalAirportCode": "AOJ",
+      "tripDays": 3,
+      "minPrice": 912000,
+      "checkedAt": "2026-12-16T23:01:26.891Z",
+      "sampleCount": 1
+    },
+    {
+      "day": "2026-12-17",
+      "departureCode": "ICN",
+      "cityCode": "CTS",
+      "arrivalAirportCode": "CTS",
+      "tripDays": 3,
+      "minPrice": 780897,
+      "checkedAt": "2026-12-16T23:01:26.891Z",
+      "sampleCount": 5
+    },
+    {
+      "day": "2026-12-17",
+      "departureCode": "ICN",
+      "cityCode": "KOJ",
+      "arrivalAirportCode": "KOJ",
+      "tripDays": 3,
+      "minPrice": 629600,
+      "checkedAt": "2026-12-16T23:01:26.891Z",
+      "sampleCount": 1
+    },
+    {
+      "day": "2026-12-17",
+      "departureCode": "ICN",
+      "cityCode": "NGO",
+      "arrivalAirportCode": "NGO",
+      "tripDays": 3,
+      "minPrice": 644138,
+      "checkedAt": "2026-12-16T23:01:26.891Z",
+      "sampleCount": 5
     }
   ]
 }
