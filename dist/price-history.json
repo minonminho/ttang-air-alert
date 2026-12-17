@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T23:01:26.948Z",
+  "updatedAt": "2026-12-17T20:22:40.652Z",
   "retentionDays": 120,
   "source": "Google Flights verified nonstop round-trip daily route-duration minimum",
   "interpretation": "Each price is a daily observed minimum across different flight departure dates for the same origin, destination airport and trip length; not a price change for an identical ticket.",
@@ -36564,6 +36564,36 @@
       "minPrice": 644138,
       "checkedAt": "2026-12-16T23:01:26.891Z",
       "sampleCount": 5
+    },
+    {
+      "day": "2026-12-18",
+      "departureCode": "ICN",
+      "cityCode": "CTS",
+      "arrivalAirportCode": "CTS",
+      "tripDays": 3,
+      "minPrice": 800300,
+      "checkedAt": "2026-12-17T20:22:40.545Z",
+      "sampleCount": 3
+    },
+    {
+      "day": "2026-12-18",
+      "departureCode": "ICN",
+      "cityCode": "KOJ",
+      "arrivalAirportCode": "KOJ",
+      "tripDays": 3,
+      "minPrice": 629600,
+      "checkedAt": "2026-12-17T20:22:40.545Z",
+      "sampleCount": 1
+    },
+    {
+      "day": "2026-12-18",
+      "departureCode": "ICN",
+      "cityCode": "OIT",
+      "arrivalAirportCode": "OIT",
+      "tripDays": 4,
+      "minPrice": 573305,
+      "checkedAt": "2026-12-17T20:22:40.545Z",
+      "sampleCount": 2
     }
   ]
 }
