@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T20:33:19.770Z",
+  "updatedAt": "2026-12-19T19:41:22.678Z",
   "retentionDays": 120,
   "source": "Google Flights verified nonstop round-trip daily route-duration minimum",
   "interpretation": "Each price is a daily observed minimum across different flight departure dates for the same origin, destination airport and trip length; not a price change for an identical ticket.",
@@ -36683,6 +36683,46 @@
       "tripDays": 3,
       "minPrice": 644200,
       "checkedAt": "2026-12-18T20:33:19.698Z",
+      "sampleCount": 1
+    },
+    {
+      "day": "2026-12-20",
+      "departureCode": "ICN",
+      "cityCode": "HIJ",
+      "arrivalAirportCode": "HIJ",
+      "tripDays": 4,
+      "minPrice": 674000,
+      "checkedAt": "2026-12-19T19:41:22.629Z",
+      "sampleCount": 1
+    },
+    {
+      "day": "2026-12-20",
+      "departureCode": "ICN",
+      "cityCode": "HKD",
+      "arrivalAirportCode": "HKD",
+      "tripDays": 6,
+      "minPrice": 859176,
+      "checkedAt": "2026-12-19T19:41:22.629Z",
+      "sampleCount": 1
+    },
+    {
+      "day": "2026-12-20",
+      "departureCode": "ICN",
+      "cityCode": "ISG",
+      "arrivalAirportCode": "ISG",
+      "tripDays": 6,
+      "minPrice": 543800,
+      "checkedAt": "2026-12-19T19:41:22.629Z",
+      "sampleCount": 1
+    },
+    {
+      "day": "2026-12-20",
+      "departureCode": "ICN",
+      "cityCode": "OIT",
+      "arrivalAirportCode": "OIT",
+      "tripDays": 5,
+      "minPrice": 672600,
+      "checkedAt": "2026-12-19T19:41:22.629Z",
       "sampleCount": 1
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T20:36:08.365Z",
+  "fetchedAt": "2026-12-19T19:44:11.821Z",
   "sources": [
     {
       "id": "ttang",
@@ -33,10 +33,11 @@
     },
     {
       "id": "modetour",
-      "status": "empty",
+      "status": "error",
       "fetchedCount": 0,
       "publishedCount": 0,
-      "reason": ""
+      "cachedCount": 0,
+      "reason": "fetch failed"
     },
     {
       "id": "hanatour",
