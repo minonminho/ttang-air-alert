@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T19:41:22.678Z",
+  "updatedAt": "2026-12-21T22:59:27.011Z",
   "retentionDays": 120,
   "source": "Google Flights verified nonstop round-trip daily route-duration minimum",
   "interpretation": "Each price is a daily observed minimum across different flight departure dates for the same origin, destination airport and trip length; not a price change for an identical ticket.",
@@ -36724,6 +36724,16 @@
       "minPrice": 672600,
       "checkedAt": "2026-12-19T19:41:22.629Z",
       "sampleCount": 1
+    },
+    {
+      "day": "2026-12-22",
+      "departureCode": "ICN",
+      "cityCode": "NGO",
+      "arrivalAirportCode": "NGO",
+      "tripDays": 5,
+      "minPrice": 633300,
+      "checkedAt": "2026-12-21T22:59:26.947Z",
+      "sampleCount": 2
     }
   ]
 }
