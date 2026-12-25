@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T23:01:51.051Z",
+  "fetchedAt": "2026-12-25T21:15:06.996Z",
   "sources": [
     {
       "id": "ttang",
@@ -26,17 +26,18 @@
   "sourceStatuses": [
     {
       "id": "ttang",
-      "status": "empty",
-      "fetchedCount": 0,
-      "publishedCount": 0,
+      "status": "ok",
+      "fetchedCount": 1,
+      "publishedCount": 1,
       "reason": ""
     },
     {
       "id": "modetour",
-      "status": "empty",
+      "status": "error",
       "fetchedCount": 0,
       "publishedCount": 0,
-      "reason": ""
+      "cachedCount": 0,
+      "reason": "fetch failed"
     },
     {
       "id": "hanatour",
@@ -62,5 +63,29 @@
     "nonstopOnly": true,
     "ttangHorizonMonths": 3
   },
-  "deals": []
+  "deals": [
+    {
+      "sourceId": "ttang",
+      "sourceName": "땡처리닷컴",
+      "collection": "promotion-calendar",
+      "dateType": "itinerary",
+      "departure": "인천",
+      "departureCode": "ICN",
+      "arrival": "오사카(간사이)",
+      "arrivalCode": "KIX",
+      "airline": "트리니티 항공",
+      "airlineCode": "TW",
+      "nonstop": true,
+      "fromDate": "2027.01.03",
+      "toDate": "2027.01.05",
+      "durationDays": 3,
+      "tripType": "왕복",
+      "price": 290000,
+      "minimumPassengers": 1,
+      "masterId": "ICN-KIX-RT-0-3-TW",
+      "gubun": "VM",
+      "reservationUrl": "https://mm.ttang.com/ttangair/search/promotion/ttangIndex.do?depdate0=20270103&trip=RT",
+      "sourceUrl": "https://mm.ttang.com/ttangair/search/promotion/ttangIndex.do"
+    }
+  ]
 }
