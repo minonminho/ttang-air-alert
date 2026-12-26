@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T21:15:06.996Z",
+  "fetchedAt": "2026-12-26T20:09:23.073Z",
   "sources": [
     {
       "id": "ttang",
@@ -33,11 +33,10 @@
     },
     {
       "id": "modetour",
-      "status": "error",
-      "fetchedCount": 0,
-      "publishedCount": 0,
-      "cachedCount": 0,
-      "reason": "fetch failed"
+      "status": "ok",
+      "fetchedCount": 1,
+      "publishedCount": 1,
+      "reason": ""
     },
     {
       "id": "hanatour",
@@ -86,6 +85,26 @@
       "gubun": "VM",
       "reservationUrl": "https://mm.ttang.com/ttangair/search/promotion/ttangIndex.do?depdate0=20270103&trip=RT",
       "sourceUrl": "https://mm.ttang.com/ttangair/search/promotion/ttangIndex.do"
+    },
+    {
+      "sourceId": "modetour",
+      "sourceName": "모두투어",
+      "departure": "인천",
+      "departureCode": "ICN",
+      "arrival": "오사카",
+      "arrivalCode": "KIX",
+      "airline": "트리니티 항공",
+      "airlineCode": "TW",
+      "nonstop": true,
+      "fromDate": "2027-01-03",
+      "toDate": "2027-01-05",
+      "tripType": "왕복",
+      "price": 290000,
+      "minimumPassengers": 1,
+      "masterId": "20040736",
+      "gubun": "MODETOUR",
+      "reservationUrl": "https://www.modetour.com/flights/discount-flight/reservation-page?id=20040736&adult=1&child=0&infant=0&step=1",
+      "sourceUrl": "https://www.modetour.com/flights/discount-flight"
     }
   ]
 }
