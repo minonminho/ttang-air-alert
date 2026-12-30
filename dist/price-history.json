@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T22:17:31.908Z",
+  "updatedAt": "2026-12-30T21:57:23.792Z",
   "retentionDays": 120,
   "source": "Google Flights verified nonstop round-trip daily route-duration minimum",
   "interpretation": "Each price is a daily observed minimum across different flight departure dates for the same origin, destination airport and trip length; not a price change for an identical ticket.",
@@ -37094,6 +37094,26 @@
       "minPrice": 283900,
       "checkedAt": "2026-12-29T22:17:31.853Z",
       "sampleCount": 2
+    },
+    {
+      "day": "2026-12-31",
+      "departureCode": "ICN",
+      "cityCode": "ISG",
+      "arrivalAirportCode": "ISG",
+      "tripDays": 3,
+      "minPrice": 632800,
+      "checkedAt": "2026-12-30T21:57:23.703Z",
+      "sampleCount": 1
+    },
+    {
+      "day": "2026-12-31",
+      "departureCode": "ICN",
+      "cityCode": "SDJ",
+      "arrivalAirportCode": "SDJ",
+      "tripDays": 3,
+      "minPrice": 698300,
+      "checkedAt": "2026-12-30T21:57:23.703Z",
+      "sampleCount": 1
     }
   ]
 }
